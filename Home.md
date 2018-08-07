@@ -8,8 +8,14 @@ I will try to improve my script from times to times, to add more services, and m
 The first version was a _quick and dirty_ try, in order to understand how to get all kind of information about AWS resources with AWS Python SDK.
 
 ## Second version
-This ~~is~~ will be an improved version, with results interpretation and a file containing all inventory information (maybe a json file).
+This ~~is~~ will be an improved version, with results interpretation and a file containing all inventory information (maybe a json file). 
 
 # What you need to know
 This code is not designed to be invulnerable. 
+
+# Configuration
+You have two configuration files you need to run this script. The 1st is a list of the AWS regions (I mean: _normal_ regions), and I guess there's no question about this one.
+
+The next file is a AWS policy file, with all IAM rights you need to have to run the script. Remember: the less is the better in a IAM world. DO NOT provide full IAM administrative rights to any user until you know what you are doing, and NEVER connect or run scripts as _root_. 
+
 
