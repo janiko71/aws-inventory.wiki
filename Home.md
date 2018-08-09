@@ -19,3 +19,9 @@ You have two configuration files you need to run this script. The 1st is a list 
 The next file is a AWS policy file, with all IAM rights you need to have to run the script. Remember: the less is the better in a IAM world. DO NOT provide full IAM administrative rights to any user until you know what you are doing, and NEVER connect or run scripts as _root_. 
 
 
+# To do
+1. A lot of compute services to add
+1. Improve logging & displaying
+1. Add arguments
+
+
