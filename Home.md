@@ -22,6 +22,7 @@ The next file is a AWS policy file, with all IAM rights you need to have to run 
 # To do
 1. A lot of compute services to add
 1. Improve logging & displaying
-1. Add arguments
+1. Genericitizing (glup)
+1. ~~Add arguments~~
 
 
