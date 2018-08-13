@@ -1,3 +1,4 @@
+The supported AWS services are (at least in the development branch) :
 * s3
 * ec2
 * vpc
