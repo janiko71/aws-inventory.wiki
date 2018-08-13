@@ -12,6 +12,10 @@ This ~~is~~ will be an improved version, with results interpretation and a file 
 
 # What you need to know
 This code is not designed to be invulnerable. 
+## and ?
+Take care when using cost explorer; even if all functions are read only (in AWS IAM), cost explorer is not free.
+## more about IAM?
+The policies included here are useful to call all needed services. But I didn't check yet if this is the minimal policy; it only includes list or read permissions, though .
 
 # Configuration
 You have two configuration files you need to run this script. The 1st is a list of the AWS regions (I mean: _normal_ regions), and I guess there's no question about this one.
