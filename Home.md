@@ -25,6 +25,7 @@ The next file is a AWS policy file, with all IAM rights you need to have to run 
 
 # To do
 1. A lot of compute services to add
+1. Use of Pagination for large inventories
 1. Multithreading (to speed it up)
 1. ~~Improve logging & displaying~~
 1. ~~Genericitizing (glup)~~
