@@ -17,6 +17,8 @@ The supported AWS services are (at least in the development branch) :
 * elasticbeanstalk
 * clouddirectory
 * codestar
+* alexa
+* workmail
 * neptune
 * acm
 * acm-pca
