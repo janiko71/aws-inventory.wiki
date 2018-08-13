@@ -19,3 +19,8 @@
 * neptune
 * acm
 * acm-pca
+* autoscaling
+* cloudformation
+* cloudtrail
+* cloudwatch
+* eks
