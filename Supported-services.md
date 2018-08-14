@@ -13,7 +13,7 @@ The supported AWS services are (at least in the development branch) :
 * kms
 * dynamodb
 * apigateway
-* ecs 
+* ecs (ok for tasks and clusters, not for services)
 * elasticbeanstalk (ok, tested)
 * clouddirectory
 * codestar
