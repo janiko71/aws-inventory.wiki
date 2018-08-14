@@ -15,8 +15,8 @@ The supported AWS services are (at least in the development branch) :
 * **apigateway** (ok, tested)
 * **ecs** (ok for tasks and clusters, not for services)
 * **elasticbeanstalk** (ok, tested)
-* **clouddirectory**
-* **codestar**
+* **clouddirectory** (not tested)
+* **codestar** (not tested)
 * **alexa** for business
 * **workmail**
 * **neptune** (ok, tested)
