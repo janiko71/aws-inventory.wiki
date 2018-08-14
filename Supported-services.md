@@ -19,9 +19,9 @@ The supported AWS services are (at least in the development branch) :
 * **codestar**
 * **alexa** for business
 * **workmail**
-* **neptune**
-* **acm**
-* **acm-pca**
+* **neptune** (ok, tested)
+* **acm** (not tested)
+* **acm-pca** (not tested)
 * **autoscaling** with autoscaling plans (ok, tested)
 * **cloudformation** (ok, tested)
 * **cloudtrail** (ok, tested)
