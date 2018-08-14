@@ -4,7 +4,7 @@ The supported AWS services are (at least in the development branch) :
 * **vpc** Virtual Private Cloud, within ec2 (ok, tested)
 * **network** interfaces within ec2 (ok, tested)
 * **ebs** elastic block store within ec2 (ok, tested)
-* **lambda**
+* **lambda** (ok, tested)
 * **lightsail**
 * **efs**
 * **glacier**
