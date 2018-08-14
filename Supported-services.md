@@ -12,7 +12,7 @@ The supported AWS services are (at least in the development branch) :
 * ce Cost Explorer, but still experimental
 * **kms** Key Management Service (ok, tested)
 * **dynamodb** (ok, tested)
-* **apigateway**
+* **apigateway** (ok, tested)
 * **ecs** (ok for tasks and clusters, not for services)
 * **elasticbeanstalk** (ok, tested)
 * **clouddirectory**
