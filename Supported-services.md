@@ -23,7 +23,7 @@ The supported AWS services are (at least in the development branch) :
 * acm
 * acm-pca
 * autoscaling
-* cloudformation
+* cloudformation (ok, tested)
 * cloudtrail
 * cloudwatch
-* eks
+* eks (ok, tested)
