@@ -1,9 +1,9 @@
 The supported AWS services are (at least in the development branch) :
 * s3
-* ec2
-* vpc
-* network
-* ebs
+* ec2 (ok, tested)
+* vpc (ok, tested)
+* network (ok, tested)
+* ebs (ok, tested)
 * lambda
 * lightsail
 * efs
@@ -13,8 +13,8 @@ The supported AWS services are (at least in the development branch) :
 * kms
 * dynamodb
 * apigateway
-* ecs
-* elasticbeanstalk
+* ecs 
+* elasticbeanstalk (ok, tested)
 * clouddirectory
 * codestar
 * alexa
