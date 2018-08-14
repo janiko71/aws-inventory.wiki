@@ -19,7 +19,7 @@ The supported AWS services are (at least in the development branch) :
 * **codestar** (not tested)
 * **alexa** for business (not tested)
 * **workmail** (not tested)
-* **neptune** (ok, tested)
+* **neptune** (ok, tested). Caution : instances are listed in RDS
 * **acm** (not tested)
 * **acm-pca** (not tested)
 * **autoscaling** with autoscaling plans (ok, tested)
