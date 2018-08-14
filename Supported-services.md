@@ -1,9 +1,9 @@
 The supported AWS services are (at least in the development branch) :
 * **s3** simple cloud storage service
 * **ec2** Elastic Compute Cloud (ok, tested)
-* **vpc** Virtual Private Cloud, within **ec2** (ok, tested)
-* **network** (ok, tested)
-* **ebs** (ok, tested)
+* **vpc** Virtual Private Cloud, within ec2 (ok, tested)
+* **network** interfaces within ec2 (ok, tested)
+* **ebs** elastic block store within ec2 (ok, tested)
 * **lambda**
 * **lightsail**
 * **efs**
@@ -22,8 +22,8 @@ The supported AWS services are (at least in the development branch) :
 * **neptune**
 * **acm**
 * **acm-pca**
-* **autoscaling**
+* **autoscaling** with autoscaling plans (ok, tested)
 * **cloudformation** (ok, tested)
-* **cloudtrail**
-* **cloudwatch**
+* **cloudtrail** (ok, tested)
+* **cloudwatch** (ok, tested)
 * **eks** Elastic Container Service for Kubernetes (ok, tested)
