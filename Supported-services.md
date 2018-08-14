@@ -1,3 +1,5 @@
+The supported AWS services are (at least in the development branch) :
+
 <small>
 
 | Service Name        | Comments                         | Tested      |
