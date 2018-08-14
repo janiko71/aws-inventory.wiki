@@ -17,8 +17,8 @@ The supported AWS services are (at least in the development branch) :
 * **elasticbeanstalk** (ok, tested)
 * **clouddirectory** (not tested)
 * **codestar** (not tested)
-* **alexa** for business
-* **workmail**
+* **alexa** for business (not tested)
+* **workmail** (not tested)
 * **neptune** (ok, tested)
 * **acm** (not tested)
 * **acm-pca** (not tested)
