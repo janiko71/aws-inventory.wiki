@@ -29,4 +29,4 @@ The supported AWS services are (at least in the development branch) :
 | _**cloudformation**_  |                                  |:heavy_check_mark:    |
 | _**cloudtrail**_      |                                  |:heavy_check_mark:    |
 | _**cloudwatch**_      |                                  |:heavy_check_mark:    |
-| _**eks**_             |Elastic Container Service for Kubernetes |ok tested|
+| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
