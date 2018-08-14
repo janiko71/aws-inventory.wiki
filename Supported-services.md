@@ -1,5 +1,5 @@
 The supported AWS services are (at least in the development branch) :
-* **s3** simple cloud storage service
+* **s3** simple cloud storage service (ok, tested)
 * **ec2** Elastic Compute Cloud (ok, tested)
 * **vpc** Virtual Private Cloud, within ec2 (ok, tested)
 * **network** interfaces within ec2 (ok, tested)
