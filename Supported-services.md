@@ -1,17 +1,17 @@
 The supported AWS services are (at least in the development branch) :
-* **s3** simple cloud storage service (ok, tested)
+* **s3** Simple cloud Storage Service (ok, tested)
 * **ec2** Elastic Compute Cloud (ok, tested)
 * **vpc** Virtual Private Cloud, within ec2 (ok, tested)
 * **network** interfaces within ec2 (ok, tested)
-* **ebs** elastic block store within ec2 (ok, tested)
+* **ebs** Elastic Block Store within ec2 (ok, tested)
 * **lambda** (ok, tested)
-* **lightsail**
-* **efs**
-* **glacier**
-* **rds**
-* ce cost explorer, but still experimental
-* **kms**
-* **dynamodb**
+* **lightsail** with ip, no ok for LB
+* **efs** Elastic File System (ok, tested)
+* **glacier** (ok, tested)
+* **rds** Relational Database Service (ok, tested)
+* ce Cost Explorer, but still experimental
+* **kms** Key Management Service (ok, tested)
+* **dynamodb** (ok, tested)
 * **apigateway**
 * **ecs** (ok for tasks and clusters, not for services)
 * **elasticbeanstalk** (ok, tested)
