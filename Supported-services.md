@@ -1,7 +1,7 @@
 <small>The supported AWS services are (at least in the development branch) :
 
 | Service Name          | Comments                         | Tested      |
-| --------------------- | -------------------------------- | -----------:|
+| --------------------- | -------------------------------- | ----------- |
 | _**s3**_              |Simple cloud Storage Service      |ok tested    |
 | _**ec2**_             |Elastic Compute Cloud             |ok tested    |
 | _**vpc**_             |Virtual Private Cloud, within ec2 |ok tested    |
