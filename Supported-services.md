@@ -34,9 +34,10 @@ The supported AWS services are (at least in the development branch) :
 | _**route53**_         |DNS Services (+ route53domains=          |:white_check_mark: |
 | _**cloudfront**_      |content delivery network                 |:white_check_mark: |
 | _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
+| _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:question:         |
 
 :heavy_check_mark: : fully supported
 
 :white_check_mark: : partial support (not all details)
 
-:question: coded but not tested
+:question: coded but not tested(except for IAM rights/policy)
