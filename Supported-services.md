@@ -31,8 +31,10 @@ The supported AWS services are (at least in the development branch) :
 | _**cloudwatch**_      |Monitoring services                      |:heavy_check_mark:    |
 | _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
 | _**batch**_           |Batch jobs service                       |:heavy_check_mark: |
-| _**route53**_         |DNS Services                             |:check_mark: |
+| _**route53**_         |DNS Services                             |:white_check_mark: |
 
 :heavy_check_mark: : fully supported
-:check_mark: : partial support (not all details)
+
+:white_check_mark: : partial support (not all details)
+
 :question: coded but not tested
