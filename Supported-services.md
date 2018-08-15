@@ -33,6 +33,7 @@ The supported AWS services are (at least in the development branch) :
 | _**batch**_           |Batch jobs service                       |:heavy_check_mark: |
 | _**route53**_         |DNS Services (+ route53domains=          |:white_check_mark: |
 | _**cloudfront**_      |content delivery network                 |:white_check_mark: |
+| _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
 
 :heavy_check_mark: : fully supported
 
