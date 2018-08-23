@@ -35,6 +35,14 @@ The supported AWS services are (at least in the development branch) :
 | _**cloudfront**_      |content delivery network                 |:white_check_mark: |
 | _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
 | _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:question:         |
+| _**elasticache**_     |Memcached/redis service                  |:heavy_check_mark: |
+| _**redshift**_        |Data warehouse service                   |:heavy_check_mark: |
+| _**storagegateway**_  |Connecting service for storage           |:heavy_check_mark: |
+| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
+| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
+| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
+| _**cloudsearch**_     |CLoudsearch Service                      |:heavy_check_mark: |
+| _**datapipeline**_    |Data flow Service                        |:heavy_check_mark: |
 
 :heavy_check_mark: : fully supported
 
