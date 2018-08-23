@@ -1,48 +1,49 @@
 The supported AWS services are (at least in the development branch) :
 
-| Service Name          | Comments                                | Tested           |
-| --------------------- | --------------------------------------- |:----------------:|
-| _**s3**_              |Simple cloud Storage Service             |:heavy_check_mark:    |
-| _**ec2**_             |Elastic Compute Cloud                    |:heavy_check_mark:    |
-| _**vpc**_             |Virtual Private Cloud, within ec2        |:heavy_check_mark:    |
-| _**network**_         |interfaces within ec2                    |:heavy_check_mark:    |
-| _**ebs**_             |Elastic Block Store within ec2           |:heavy_check_mark:    |
-| _**lambda**_          |Serverless functions                     |:heavy_check_mark:    |
-| _**lightsail**_       |with ip                                  |:x: for LB|
-| _**efs**_             |Elastic File System                      |:heavy_check_mark:    |
-| _**glacier**_         |Cold storage                             |:heavy_check_mark:    |
-| _**rds**_             |Relational Database Service              |:heavy_check_mark:    |
-| _ce_                  |Cost Explorer                            |Still experimental|
-| _**kms**_             |Key Management Service                   |:heavy_check_mark:    |
-| _**dynamodb**_        |NoSQL database                           |:heavy_check_mark:    |
-| _**apigateway**_      |API service (network)                    |:heavy_check_mark:    |
-| _**ecs**_             |Elastic Container Service                |:x: services|
-| _**elasticbeanstalk**_|Web Applications deployment              |:heavy_check_mark:    |
-| _**clouddirectory**_  |Directory services                       |:question:   |
-| _**codestar**_        |Software development activities          |:question:   |
-| _**alexa**_           |Alexa for business                       |:question:   |
-| _**workmail**_        |Business mail                            |:question:   |
-| _**neptune**_         |:exclamation: instances are listed in RDS   |:heavy_check_mark:    |
-| _**acm**_             |Certificate manager                      |:question:   |
-| _**acm-pca**_         |Private Certificate Authority            |:question:   |
-| _**autoscaling**_     |Autoscaling plans                        |:heavy_check_mark:    |
-| _**cloudformation**_  |Infrastructure resources describing      |:heavy_check_mark:    |
-| _**cloudtrail**_      |Logging/auditing                         |:heavy_check_mark:    |
-| _**cloudwatch**_      |Monitoring services                      |:heavy_check_mark:    |
-| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
-| _**batch**_           |Batch jobs service                       |:heavy_check_mark: |
-| _**route53**_         |DNS Services (+ route53domains=          |:white_check_mark: |
-| _**cloudfront**_      |content delivery network                 |:white_check_mark: |
-| _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
-| _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:question:         |
-| _**elasticache**_     |Memcached/redis service                  |:heavy_check_mark: |
-| _**redshift**_        |Data warehouse service                   |:heavy_check_mark: |
-| _**storagegateway**_  |Connecting service for storage           |:heavy_check_mark: |
-| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
-| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
-| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
-| _**cloudsearch**_     |CLoudsearch Service                      |:heavy_check_mark: |
-| _**datapipeline**_    |Data flow Service                        |:heavy_check_mark: |
+| Domain          | Service Name          | Comments                                | Tested           |
+| --------------- | --------------------- | --------------------------------------- |:----------------:|
+|compute| _**ec2**_             |Elastic Compute Cloud                    |:heavy_check_mark:    |
+|compute| _**network**_         |interfaces within ec2                    |:heavy_check_mark:    |
+|compute| _**ebs**_             |Elastic Block Store within ec2           |:heavy_check_mark:    |
+|compute| _**lambda**_          |Serverless functions                     |:heavy_check_mark:    |
+|compute| _**lightsail**_       |with ip                                  |:x: for LB|
+|compute| _**ecs**_             |Elastic Container Service                |:x: services|
+|compute| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
+|compute| _**batch**_           |Batch jobs service                       |:heavy_check_mark: |
+|compute| _**elasticbeanstalk**_|Web Applications deployment              |:heavy_check_mark:    |
+|storage| _**s3**_              |Simple cloud Storage Service             |:heavy_check_mark:    |
+|storage| _**efs**_             |Elastic File System                      |:heavy_check_mark:    |
+|storage| _**glacier**_         |Cold storage                             |:heavy_check_mark:    |
+|storage| _**storagegateway**_  |Connecting service for storage           |:heavy_check_mark: |
+|database| _**rds**_             |Relational Database Service              |:heavy_check_mark:    |
+|database| _**dynamodb**_        |NoSQL database                           |:heavy_check_mark:    |
+|database| _**neptune**_         |:exclamation: instances are listed in RDS   |:heavy_check_mark:    |
+|database| _**elasticache**_     |Memcached/redis service                  |:heavy_check_mark: |
+|database| _**redshift**_        |Data warehouse service                   |:heavy_check_mark: |
+|network| _**vpc**_             |Virtual Private Cloud, within ec2        |:heavy_check_mark:    |
+|network| _**apigateway**_      |API service (network)                    |:heavy_check_mark:    |
+|network| _**route53**_         |DNS Services (+ route53domains=          |:white_check_mark: |
+|network| _**cloudfront**_      |content delivery network                 |:white_check_mark: |
+|billing| _ce_                  |Cost Explorer                            |Still experimental|
+|security| _**kms**_             |Key Management Service                   |:heavy_check_mark:    |
+|security| _**clouddirectory**_  |Directory services                       |:question:   |
+|security| _**acm**_             |Certificate manager                      |:question:   |
+|security| _**acm-pca**_         |Private Certificate Authority            |:question:   |
+|security| _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
+|security| _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:question:         |
+|develop.| _**codestar**_        |Software development activities          |:question:   |
+|business| _**alexa**_           |Alexa for business                       |:question:   |
+|business| _**workmail**_        |Business mail                            |:question:   |
+|managmnt.| _**autoscaling**_     |Autoscaling plans                        |:heavy_check_mark:    |
+|managmnt.| _**cloudformation**_  |Infrastructure resources describing      |:heavy_check_mark:    |
+|managmnt.| _**cloudtrail**_      |Logging/auditing                         |:heavy_check_mark:    |
+|managmnt.| _**cloudwatch**_      |Monitoring services                      |:heavy_check_mark:    |
+|integration| _**mq**_             |Message broker                     |:heavy_check_mark: |
+|integration| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
+|integration| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
+|analytics| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
+|analytics| _**cloudsearch**_     |CLoudsearch Service                      |:heavy_check_mark: |
+|analytics| _**datapipeline**_    |Data flow Service                        |:heavy_check_mark: |
 
 :heavy_check_mark: : fully supported
 
