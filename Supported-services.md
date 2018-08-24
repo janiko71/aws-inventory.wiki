@@ -42,7 +42,7 @@ The supported AWS services are (at least in the development branch) :
 |integration| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
 |integration| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
 |analytics| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
-|analytics| _**cloudsearch**_     |CLoudsearch Service                      |:heavy_check_mark: |
+|analytics| _**cloudsearch**_     |Cloudsearch Service                      |:heavy_check_mark: |
 |analytics| _**datapipeline**_    |Data flow Service                        |:heavy_check_mark: |
 
 :heavy_check_mark: : fully supported
