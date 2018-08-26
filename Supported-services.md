@@ -6,7 +6,7 @@ The supported AWS services are (at least in the development branch) :
 |compute| _**network**_         |interfaces within ec2                    |:heavy_check_mark:    |
 |compute| _**ebs**_             |Elastic Block Store within ec2           |:heavy_check_mark:    |
 |compute| _**lambda**_          |Serverless functions                     |:heavy_check_mark:    |
-|compute| _**lightsail**_       |with ip                                  |:x: for LB|
+|compute| _**lightsail**_       |with ip                                  |:heavy_check_mark:    |
 |compute| _**ecs**_             |Elastic Container Service                |:x: services|
 |compute| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
 |compute| _**batch**_           |Batch jobs service                       |:heavy_check_mark: |
