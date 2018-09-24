@@ -4,6 +4,8 @@ This is a very **simple** version of my inventory script. It should help some ha
 
 I will try to improve my script from times to times, to add more services, and may be to add features to inject results in some tools (to be defined).
 
+First inspired from https://github.com/powerupcloud/AWSInventoryLambda but not forked because it has been too much modified. Then rewritten from scratch to be more pythonified.
+
 ## First version
 The first version was a _quick and dirty_ try, in order to understand how to get all kind of information about AWS resources with AWS Python SDK.
 
