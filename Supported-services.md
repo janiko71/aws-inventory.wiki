@@ -24,6 +24,8 @@ The supported AWS services are (at least in the development branch) :
 |network| _**apigateway**_      |API service (network)                    |:heavy_check_mark:    |
 |network| _**route53**_         |DNS Services (+ route53domains=          |:white_check_mark: |
 |network| _**cloudfront**_      |content delivery network                 |:white_check_mark: |
+|network| _**elb**_             |Elastic Load Balancer                    |:white_check_mark: |
+|network| _**elbv2**_           |Elastic Load Balancer v2                 |:white_check_mark: |
 |billing| _ce_                  |Cost Explorer                            |Still experimental|
 |security| _**kms**_             |Key Management Service                   |:heavy_check_mark:    |
 |security| _**clouddirectory**_  |Directory services                       |:question:   |
@@ -41,6 +43,7 @@ The supported AWS services are (at least in the development branch) :
 |integration| _**mq**_             |Message broker                     |:heavy_check_mark: |
 |integration| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
 |integration| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
+|analytics| _**emr**_             |Elastic Map Reduce                       |:white_check_mark: |
 |analytics| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
 |analytics| _**cloudsearch**_     |Cloudsearch Service                      |:heavy_check_mark: |
 |analytics| _**datapipeline**_    |Data flow Service                        |:heavy_check_mark: |
