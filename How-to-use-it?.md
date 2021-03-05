@@ -1,4 +1,4 @@
-For now, all inventories are executed in sequence, so this script may be a little long. By default, all known services are inventoried. You just have to type : 
+For now, all inventories are executed, so this script may be a little long. By default, all known services are inventoried. You just have to type : 
 
 `$ python ./inventory`
 
