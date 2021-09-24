@@ -13,7 +13,7 @@ The supported AWS services are (at least in the development branch) :
 |compute| _**outposts**_|AWS Outposts             |:question:    |
 |container| _**ecs**_             |Elastic Container Service                |:x: services|
 |container| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
-|container| _**eks**_             |Elastic Container Registry |:heavy_check_mark: |
+|container| _**ecr**_             |Elastic Container Registry |:heavy_check_mark: |
 |storage| _**s3**_              |Simple cloud Storage Service             |:heavy_check_mark:    |
 |storage| _**efs**_             |Elastic File System                      |:heavy_check_mark:    |
 |storage| _**glacier**_         |Cold storage                             |:heavy_check_mark:    |
