@@ -7,12 +7,13 @@ The supported AWS services are (at least in the development branch) :
 |compute| _**ebs**_             |Elastic Block Store within ec2           |:heavy_check_mark:    |
 |compute| _**lambda**_          |Serverless functions                     |:heavy_check_mark:    |
 |compute| _**lightsail**_       |with ip                                  |:heavy_check_mark:    |
-|compute| _**ecs**_             |Elastic Container Service                |:x: services|
-|compute| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
 |compute| _**batch**_           |Batch jobs service                       |:heavy_check_mark: |
 |compute| _**elasticbeanstalk**_|Web Applications deployment              |:heavy_check_mark:    |
 |compute| _**serverlessrepo**_|Serverless Application Repository             |:heavy_check_mark:    |
 |compute| _**outposts**_|AWS Outposts             |:question:    |
+|container| _**ecs**_             |Elastic Container Service                |:x: services|
+|container| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
+|container| _**eks**_             |Elastic Container Registry |:heavy_check_mark: |
 |storage| _**s3**_              |Simple cloud Storage Service             |:heavy_check_mark:    |
 |storage| _**efs**_             |Elastic File System                      |:heavy_check_mark:    |
 |storage| _**glacier**_         |Cold storage                             |:heavy_check_mark:    |
@@ -22,6 +23,8 @@ The supported AWS services are (at least in the development branch) :
 |database| _**neptune**_         |:exclamation: instances are listed in RDS   |:heavy_check_mark:    |
 |database| _**elasticache**_     |Memcached/redis service                  |:heavy_check_mark: |
 |database| _**redshift**_        |Data warehouse service                   |:heavy_check_mark: |
+|database| _**docdb**_        |DocumentDB                   |:heavy_check_mark: |
+|database| _**qldb**_        |Ledger QLDB                   |:question: |
 |network| _**vpc**_             |Virtual Private Cloud, within ec2        |:heavy_check_mark:    |
 |network| _**apigateway**_      |API service (network)                    |:heavy_check_mark:    |
 |network| _**route53**_         |DNS Services (+ route53domains=          |:white_check_mark: |
