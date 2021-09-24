@@ -11,6 +11,8 @@ The supported AWS services are (at least in the development branch) :
 |compute| _**eks**_             |Elastic Container Service for Kubernetes |:heavy_check_mark: |
 |compute| _**batch**_           |Batch jobs service                       |:heavy_check_mark: |
 |compute| _**elasticbeanstalk**_|Web Applications deployment              |:heavy_check_mark:    |
+|compute| _**serverlessrepo**_|Serverless Application Repository             |:heavy_check_mark:    |
+|compute| _**outposts**_|AWS Outposts             |:question:    |
 |storage| _**s3**_              |Simple cloud Storage Service             |:heavy_check_mark:    |
 |storage| _**efs**_             |Elastic File System                      |:heavy_check_mark:    |
 |storage| _**glacier**_         |Cold storage                             |:heavy_check_mark:    |
