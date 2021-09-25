@@ -51,6 +51,7 @@ The supported AWS services are (at least in the development branch) :
 |integration| _**mq**_             |Message broker                     |:heavy_check_mark: |
 |integration| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
 |integration| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
+|integration| _**stepfunctions**_   |Step Functions              |:heavy_check_mark: |
 |analytics| _**emr**_             |Elastic Map Reduce                       |:white_check_mark: |
 |analytics| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
 |analytics| _**cloudsearch**_     |Cloudsearch Service                      |:heavy_check_mark: |
