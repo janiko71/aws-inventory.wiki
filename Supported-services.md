@@ -25,6 +25,8 @@ The supported AWS services are (at least in the development branch) :
 |database| _**redshift**_        |Data warehouse service                   |:heavy_check_mark: |
 |database| _**docdb**_        |DocumentDB                   |:heavy_check_mark: |
 |database| _**qldb**_        |Ledger QLDB                   |:question: |
+|database| _**memorydb**_        |MemoryDB for Redis          |:question: |
+|database| _**timestream**_        |Timestream                   |:question: |
 |network| _**vpc**_             |Virtual Private Cloud, within ec2        |:heavy_check_mark:    |
 |network| _**apigateway**_      |API service (network)                    |:heavy_check_mark:    |
 |network| _**route53**_         |DNS Services (+ route53domains=          |:white_check_mark: |
@@ -39,6 +41,7 @@ The supported AWS services are (at least in the development branch) :
 |security| _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
 |security| _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:question:         |
 |develop.| _**codestar**_        |Software development activities          |:question:   |
+|develop.| _**codecommit**_        |CodeCommit          |:question:   |
 |business| _**alexa**_           |Alexa for business                       |:question:   |
 |business| _**workmail**_        |Business mail                            |:question:   |
 |managmnt.| _**autoscaling**_     |Autoscaling plans                        |:heavy_check_mark:    |
