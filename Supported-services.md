@@ -42,6 +42,7 @@ The supported AWS services are (at least in the development branch) :
 |security| _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:question:         |
 |develop.| _**codestar**_        |Software development activities          |:question:   |
 |develop.| _**codecommit**_        |CodeCommit          |:question:   |
+|develop.| _**codeartifact**_        |CodeArtifact          |:x: IAM issue  |
 |business| _**alexa**_           |Alexa for business                       |:question:   |
 |business| _**workmail**_        |Business mail                            |:question:   |
 |managmnt.| _**autoscaling**_     |Autoscaling plans                        |:heavy_check_mark:    |
