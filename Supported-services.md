@@ -40,7 +40,7 @@ The supported AWS services are (at least in the development branch) :
 |security| _**acm-pca**_         |Private Certificate Authority            |:question:   |
 |security| _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
 |security| _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:heavy_check_mark:         |
-|security| _**guardduty**_             |GuardDuty (detectors))  |:question:         |
+|security| _**guardduty**_             |GuardDuty (detectors))  |:white_check_mark:         |
 |security| _**WAF**_         |WAF, WAFv2, WAF-Regional            |:question:   |
 |develop.| _**codestar**_        |Software development activities          |:question:   |
 |develop.| _**codecommit**_        |CodeCommit          |:question:   |
