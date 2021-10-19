@@ -18,6 +18,7 @@ The supported AWS services are (at least in the development branch) :
 |storage| _**efs**_             |Elastic File System                      |:heavy_check_mark:    |
 |storage| _**glacier**_         |Cold storage                             |:heavy_check_mark:    |
 |storage| _**storagegateway**_  |Connecting service for storage           |:heavy_check_mark: |
+|storage| _**fsx**_  |FSx  (File storage)           |:heavy_check_mark: |
 |database| _**rds**_             |Relational Database Service              |:heavy_check_mark:    |
 |database| _**dynamodb**_        |NoSQL database                           |:heavy_check_mark:    |
 |database| _**neptune**_         |:exclamation: instances are listed in RDS   |:heavy_check_mark:    |
@@ -55,7 +56,8 @@ The supported AWS services are (at least in the development branch) :
 |integration| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
 |integration| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
 |integration| _**stepfunctions**_   |Step Functions              |:heavy_check_mark: |
-|integration| _**events**_   |Events manager              |:question: |
+|integration| _**events**_   |EventBridge              |:question: |
+|integration| _**appflow**_   |AppFlow|:question: |
 |analytics| _**emr**_             |Elastic Map Reduce                       |:white_check_mark: |
 |analytics| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
 |analytics| _**cloudsearch**_     |Cloudsearch Service                      |:heavy_check_mark: |
