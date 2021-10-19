@@ -62,7 +62,8 @@ The supported AWS services are (at least in the development branch) :
 |analytics| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
 |analytics| _**cloudsearch**_     |Cloudsearch Service                      |:heavy_check_mark: |
 |analytics| _**datapipeline**_    |Data flow Service                        |:heavy_check_mark: |
-|M.Learn.| _**sagemaker**_   |SageMaker (domains, projects)              |:question: |
+|machine learning| _**sagemaker**_   |SageMaker (domains, projects, notebooks)              |:question: |
+|machine learning| _**forecast**_   |Forecast (datasets, predictors)              |:question: |
 
 :heavy_check_mark: : fully supported
 
