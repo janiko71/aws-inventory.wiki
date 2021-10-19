@@ -40,7 +40,7 @@ The supported AWS services are (at least in the development branch) :
 |security| _**acm-pca**_         |Private Certificate Authority            |:question:   |
 |security| _**secrets**_         |Secrets Manager                          |:heavy_check_mark: |
 |security| _**hsm**_             |CloudHSM (clusters, hsms, luna clients)  |:heavy_check_mark:         |
-|security| _**guardduty**_             |GuardDuty (detectors))  |:white_check_mark:         |
+|security| _**guardduty**_             |GuardDuty (detectors))  |:heavy_check_mark:         |
 |security| _**WAF**_         |WAF, WAFv2, WAF-Regional            |:question:   |
 |develop.| _**codestar**_        |Software development activities          |:question:   |
 |develop.| _**codecommit**_        |CodeCommit          |:question:   |
@@ -55,6 +55,7 @@ The supported AWS services are (at least in the development branch) :
 |integration| _**sqs**_             |Simple Queue Service                     |:heavy_check_mark: |
 |integration| _**sns**_             |Simple Notification Service              |:heavy_check_mark: |
 |integration| _**stepfunctions**_   |Step Functions              |:heavy_check_mark: |
+|integration| _**events**_   |Events manager              |:question: |
 |analytics| _**emr**_             |Elastic Map Reduce                       |:white_check_mark: |
 |analytics| _**es**_              |Elasticsearch Service                    |:heavy_check_mark: |
 |analytics| _**cloudsearch**_     |Cloudsearch Service                      |:heavy_check_mark: |
