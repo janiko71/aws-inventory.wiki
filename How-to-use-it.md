@@ -11,7 +11,7 @@ $ python ./new_inventory_api.py [--policy-dir policies] [--with-meta] [--with-ex
 * ```--with-empty``` : Include empty values in the inventory.
 
 ## Logs information
-A log file is created and updated during execution. 
+A log file is created and updated during execution. Don't forget the the script use multi-threading, so the information may not be in logical order (a API call may not be followed immediately by the end of the call): information is writing in chronological order. 
 
 ## AWS IAM rights
 Don't forget to execute the script with appropriate IAM permissions, that means your user has all the rights described in the policy files you need to create with the ```create_policy.py script```
@@ -19,7 +19,9 @@ Don't forget to execute the script with appropriate IAM permissions, that means 
 ## Feature to add
 If you have multiple profiles in your AWS CLI configuration file (in `[HOME]\.aws\credentials`), you can choose which one to use. By default, it's... default. The script will stop in case of non-existent profile.
 
-`$ python ./py inventory.py --profile toto --services ec2 s3 efs`
+```sh
+$ python ./new_inventory_api.py --profile toto
+```
 
 If you want to execute this script within multiple AWS accounts, you should use AWS roles.
 
