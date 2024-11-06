@@ -24,9 +24,3 @@ Take care when using cost explorer; even if all functions are read only (in AWS 
   ```sh
   pip install -r requirements.txt
   ```  
-## More about IAM?
-By design, you SHOULD only use minimal rights; and the only ones you need. Good new: these rights are calculated from the JSON files where the ressources and services are described, so it should be as minimal as possible. But you need to do a couple of things for that:
-1. Run ```create_policy_files.py```: it will create one (or more) JSON file containing the need permissions for the inventory. Due to limitations into AWS console, the legnth of one policy is limited, so if there are many, the file is splitted. By default, the policies files are in the ```output_policies``` directory.
-2. Create user-owned policies into the AWS console (one policy for each file).
-3. Attach these policies to the user you will use to run the script.
-4. If needed, configure your AWS environnement where the inventory script will run. Generally, do ```aws configure``` to set the access key for the user you will use.
