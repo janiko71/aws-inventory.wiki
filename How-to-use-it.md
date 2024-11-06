@@ -20,7 +20,7 @@ By design, you SHOULD only use minimal rights; and the only ones you need. Good 
 1. Run ```create_policy_files.py```: it will create one (or more) JSON file containing the need permissions for the inventory. Due to limitations into AWS console, the legnth of one policy is limited, so if there are many, the file is splitted. By default, the policies files are in the ```output_policies``` directory.
 2. Create user-owned policies into the AWS console (one policy for each file).
 3. Attach these policies to the user you will use to run the script.
-4. If needed, configure your AWS environnement where the inventory script will run. Generally, do ```aws configure``` to set the access key for the user you will use.
+4. If needed, configure your AWS environnement where the inventory script will run. Generally, do ```aws configure``` to set the [access key](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html) for the user you will use.
 
 ## Feature to add
 If you have multiple profiles in your AWS CLI configuration file (in `[HOME]\.aws\credentials`), you can choose which one to use. By default, it's... default. The script will stop in case of non-existent profile.
