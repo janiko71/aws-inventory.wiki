@@ -1,31 +1,22 @@
-For now, all inventories are executed, so this script may be a little long. By default, all known services are inventoried. You just have to type : 
+This script is intented to be executed from any python environment (and not only as a AWS lambda function as the original script). Once the AWS user is correctly configured, you can run the inventory as many times you need. For now, all inventories are executed, so this script may be a little long. By default, all known services are inventoried. 
 
-`$ python ./inventory`
+```sh
+$ python ./new_inventory_api.py [--policy-dir policies] [--with-meta] [--with-extra] [--with-empty]
+```
 
-## Arguments 
-There are a couple of useful arguments to know.
-### Services
-First, you may call this script only for desired services. For instance : 
+## Arguments
+* ```--policy-dir``` : Directory containing the IAM policy files (default: policies).
+* ```--with-meta``` : Include metadata in the inventory.
+* ```--with-extra``` : Include Availability Zones, Regions, and Account Attributes in the inventory.
+* ```--with-empty``` : Include empty values in the inventory.
 
-`$ python ./inventory --services efs ecs acm`
-
-It will reduce the time of processing, of course.
-### Informations
-A log file is created and updated during execution. You may choose the level of logging by using one of these keywords, added anywhere in the command line : 
-- debug
-- info
-- warning
-- error
-
-The default level is warning (when you don't use any log level in command line).
-
-`$ python ./inventory --log debug` will log all possibles messages.
-
-`$ python ./inventory --services ec2 acm --log error` will only log errors trapped by the script.
+## Logs information
+A log file is created and updated during execution. 
 
 ## AWS IAM rights
-Don't forget to execute the script with appropriate IAM rights, that means your user has all the rights described in the policy files. You can attach directly the policies to the user, or to a group bound to the user, or to a role.
-### Profiles
+Don't forget to execute the script with appropriate IAM permissions, that means your user has all the rights described in the policy files you need to create with the ```create_policy.py script```
+
+## Feature to add
 If you have multiple profiles in your AWS CLI configuration file (in `[HOME]\.aws\credentials`), you can choose which one to use. By default, it's... default. The script will stop in case of non-existent profile.
 
 `$ python ./py inventory.py --profile toto --services ec2 s3 efs`
