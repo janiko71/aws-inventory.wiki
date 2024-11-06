@@ -1,4 +1,4 @@
-This script is intented to be executed from any python environment (and not only as a AWS lambda function as the original script). Once the AWS user is correctly configured, you can run the inventory as many times you need. For now, all inventories are executed, so this script may be a little long. By default, all known services are inventoried. 
+This script is intented to be executed from any python environment. Once the AWS user is correctly configured, you can run the inventory as many times you need. For now, all inventories are executed, so this script may be a little long. By default, all known services are inventoried. 
 
 ```sh
 $ python ./new_inventory_api.py [--policy-dir policies] [--with-meta] [--with-extra] [--with-empty]
@@ -11,7 +11,7 @@ $ python ./new_inventory_api.py [--policy-dir policies] [--with-meta] [--with-ex
 * ```--with-empty``` : Include empty values in the inventory.
 
 ## Logs information
-A log file is created and updated during execution. Don't forget that the script use multi-threading, so the information may not be in logical order (a API call may not be followed immediately by the end of the call): information is writing in chronological order. 
+A log file is created and updated during execution. Don't forget that the script uses multi-threading, so the information may not be in logical order (a API call may not be followed immediately by the end of the call): information is writing in chronological order. 
 
 ## AWS IAM rights
 Don't forget to execute the script with appropriate IAM permissions, that means your user has all the rights described in the policy files you need to create with the ```create_policy.py script```
