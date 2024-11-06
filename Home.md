@@ -30,16 +30,3 @@ By design, you SHOULD only use minimal rights; and the only ones you need. Good 
 2. Create user-owned policies into the AWS console (one policy for each file).
 3. Attach these policies to the user you will use to run the script.
 4. If needed, configure your AWS environnement where the inventory script will run. Generally, do ```aws configure``` to set the access key for the user you will use.
-
-## How to use it
-This script is intented to be executed from any python environment (and not only as a AWS lambda function as the original script). Once the AWS user is correctly configured, you can run the inventory as many times you need. 
-
-```sh
-python new_inventory_api.py [--policy-dir policies] [--with-meta] [--with-extra] [--with-empty]
-```
-
-### Arguments
-* ```--policy-dir``` : Directory containing the IAM policy files (default: policies).
-* ```--with-meta``` : Include metadata in the inventory.
-* ```--with-extra``` : Include Availability Zones, Regions, and Account Attributes in the inventory.
-* ```--with-empty``` : Include empty values in the inventory.
