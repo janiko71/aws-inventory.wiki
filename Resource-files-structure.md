@@ -41,6 +41,41 @@ The first node is the object type (the key used to access the object in the resp
 - `detail_function`: The function to call to get the detailed inventory.
 - `detail_param`: The parameter to use to call the detailed inventory functions.
 
+
+# Schema for `inventory_local_compute.yaml`
+
+```plaintext
+[inventory_local_compute.yaml](http://_vscodecontentref_/0)
+|
+|-- resource_name (e.g., apprunner, autoscaling)
+    |
+    |-- region_type: <local|global>
+    |
+    |-- boto_resource_name: <boto3_resource_name>
+    |
+    |-- category: <category_name>
+    |
+    |-- inventory_nodes:
+        |
+        |-- node_name (e.g., Services)
+            |
+            |-- permissions: <list_of_permissions>
+            |
+            |-- function: <function_name>
+            |
+            |-- details:
+                |
+                |-- detail_node_name (e.g., Service)
+                    |
+                    |-- permissions: <list_of_permissions>
+                    |
+                    |-- item_search_id: <item_identifier_key>
+                    |
+                    |-- detail_function: <detail_function_name>
+                    |
+                    |-- detail_param: <detail_parameter>
+```
+
 ## Example
 
 ```yaml
