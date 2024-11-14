@@ -33,9 +33,8 @@ For example, if the inventory includes EC2 instances, the `detail_handling` func
 
 The `detail_handling` function also includes error handling mechanisms to manage any exceptions that might occur during the API calls. This is important because AWS environments can be complex, and network issues or API rate limits can cause errors. By handling these exceptions gracefully, the function ensures that the inventory process can continue even if some detail retrievals fail.
 
-Overall, the `detail_handling` function enhances the inventory process by providing detailed and comprehensive information about AWS resources, which is essential for effective resource management and decision-making.
-
 ### inventory_handling
+
 ```python
 def inventory_handling(category, region_name, resource, boto_resource_name, node_details, key, progress_callback):
 
@@ -116,4 +115,4 @@ As the threads execute, they call the `inventory_handling` function to retrieve 
 
 Once all threads have completed their tasks, `list_used_resources` aggregates the results and logs the execution time and final inventory data. It writes the inventory results to a JSON file for further analysis and reporting. Finally, the function returns the comprehensive inventory results, which include detailed information about all AWS resources across the specified regions.
 
-Overall, the `list_used_resources` function is a critical component of the AWS inventory script, providing a structured and efficient way to gather and process resource information across multiple regions. Its use of multithreading and robust error handling ensures that the inventory process is both fast and reliable.
+The `list_used_resources` function is a critical component of the AWS inventory script, providing a structured way to gather and process resource information across multiple regions. Its use of multithreading and robust error handling ensures that the inventory process is both fast and reliable.
