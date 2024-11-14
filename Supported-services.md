@@ -1,3 +1,5 @@
+**old version, to be revised**
+
 The supported AWS services are (at least in the development branch) :
 
 | Domain          | Service Name          | Comments                                | Tested           |
