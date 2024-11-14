@@ -2,7 +2,22 @@
 
 Here are some explanations for the functions used in the code.
 
-### detail_handling
+
+## Project Structure and Key Components
+
+The `new_inventory_api.py` file is a Python script designed for inventorying AWS services for a specified account across all available regions. It uses multi-threading to perform inventory operations concurrently. The key components are:
+
+- **Global Variables**: Manages inventory results, progress counters, and threading configurations.
+- **Modules Imported**: `threading`, `boto3`, `json`, `os`, `sys`, `re`, `datetime`, `time`, `argparse`, `multiprocessing`, `concurrent.futures`, `tqdm`, `glob`, `utils` (custom utility functions).
+- **Classes**:
+  - `InventoryThread`: A thread class for performing inventory tasks.
+- **Functions**:
+  - Utility Functions: `write_log`, `transform_function_name`, `json_serial`, `is_empty`.
+  - Inventory Management Functions: `get_all_regions`, `test_region_connectivity`, `create_services_structure`, `inventory_handling`, `list_used_services`.
+- The `main` function initiates the script execution, parses arguments, and manages the inventory process.
+
+
+### function `detail_handling`
 
 ```python
 def detail_handling(client, inventory, node_details, resource, key):
@@ -33,7 +48,7 @@ For example, if the inventory includes EC2 instances, the `detail_handling` func
 
 The `detail_handling` function also includes error handling mechanisms to manage any exceptions that might occur during the API calls. This is important because AWS environments can be complex, and network issues or API rate limits can cause errors. By handling these exceptions gracefully, the function ensures that the inventory process can continue even if some detail retrievals fail.
 
-### inventory_handling
+### function `inventory_handling`
 
 ```python
 def inventory_handling(category, region_name, resource, boto_resource_name, node_details, key, progress_callback):
@@ -82,7 +97,7 @@ The `list_used_resources` function orchestrates the overall inventory process. I
 
 The script's main function handles command-line arguments, finds policy files, converts YAML policy files to JSON, and calls the `list_used_resources` function to perform the inventory and list used resources. The script is designed to be run with appropriate command-line arguments to perform the inventory, making it a comprehensive tool for AWS resource inventory management.
 
-### list_used_resources
+### function `list_used_resources`
 
 ```python
 def list_used_resources(inventory_structure):
