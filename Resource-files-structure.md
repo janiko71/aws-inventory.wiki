@@ -42,11 +42,9 @@ The first node is the object type (the key used to access the object in the resp
 - `detail_param`: The parameter to use to call the detailed inventory functions.
 
 
-# Schema for `inventory_local_compute.yaml`
+# Schema
 
 ```plaintext
-[inventory_local_compute.yaml](http://_vscodecontentref_/0)
-|
 |-- resource_name (e.g., apprunner, autoscaling)
     |
     |-- region_type: <local|global>
