@@ -1,7 +1,13 @@
 # YAML File Structure
 
 ## Overview
-The YAML file `inventory_local_compute.yaml` organizes AWS resources for inventory purposes. The structure uses 4 spaces for indentation.
+The provided YAML files are configuration files that outlines the structure and details for managing an inventory of AWS resources using boto3, the AWS SDK for Python. The file uses a hierarchical structure with indentation to represent different levels of information.
+
+At the top level, the file defines resource names, such as `apprunner` or `autoscaling`. Each resource has several associated keys that provide specific details about the resource. The `region_type` key indicates whether the service is available locally (`local`) or globally (`global`). The `boto_resource_name` key specifies the name of the boto3 resource used to interact with the service, which is typically the service name in the AWS SDK but may differ in some cases. The `category` key groups resources into categories like 'Compute' for EC2 or 'Storage' for EFS, FSx, Glacier, etc.
+
+The `inventory_nodes` key contains a list of functions to call to retrieve the inventory of the service. Each node represents a resource type, such as `Services` for `apprunner`. Within each node, there are keys like `permissions`, which lists the permissions required to call the function, and `function`, which specifies the function to call to get the inventory of the resource.
+
+Additionally, the configuration can include one or more detail functions to fetch more detailed information about the items returned by the inventory function. Each detail function is represented as a dictionary with keys such as `permissions` (listing the required permissions), `item_search_id` (the key in the item used as an identifier), `detail_function` (the function to call for detailed inventory), and `detail_param` (the parameter to use when calling the detailed inventory functions).
 
 ## Structure
 
